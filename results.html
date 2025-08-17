@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Results - Dashboard</title>
+    <link rel="stylesheet" href="main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Background Image Container -->
+        <div class="background-image"></div>
+        
+        <!-- Main Content -->
+        <div class="content">
+            <!-- Back Button -->
+            <a href="index.html" class="back-button">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M19 12H5M12 19L5 12L12 5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Back to Search
+            </a>
+            
+            <!-- Temperature Weather Card -->
+            <div class="weather-card">
+                <!-- Temperature Section -->
+                <div class="temperature-section">
+                    <div class="temp-display">
+                        <span class="temp-number">20</span>
+                        <span class="temp-degree">°C</span>
+                    </div>
+                    <div class="weather-icon">
+                        <svg width="350" height="350" viewBox="0 0 350 350" fill="none">
+                            <!-- Sun icon -->
+                            <circle cx="175" cy="175" r="102" fill="#FFF9BF"/>
+                            <circle cx="175" cy="175" r="102" stroke="#191919" stroke-width="1"/>
+                            <!-- Sun rays -->
+                            <path d="M175 58L175 38M175 312L175 292M292 175L312 175M38 175L58 175M250 100L265 85M85 265L100 250M265 250L250 265M100 100L85 85" stroke="#FFF9BF" stroke-width="8" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Weather Details Card -->
+            <div class="weather-card">
+                <!-- Weather Details -->
+                <div class="weather-details">
+                    <div class="detail-item">
+                        <div class="detail-icon wind-icon">
+                            <svg width="100" height="100" viewBox="0 0 100 100" fill="none">
+                                <!-- Wind icon -->
+                                <path d="M10 25C15 25 20 30 20 35C20 40 15 45 10 45M30 15C35 15 40 20 40 25C40 30 35 35 30 35M50 35C55 35 60 40 60 45C60 50 55 55 50 55" stroke="#54C8F1" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div class="detail-text">
+                            <h3>Wind</h3>
+                            <p>12 km/h</p>
+                        </div>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <div class="detail-icon humidity-icon">
+                            <svg width="100" height="100" viewBox="0 0 100 100" fill="none">
+                                <!-- Humidity icon -->
+                                <path d="M25 20C25 15 30 10 35 10C40 10 45 15 45 20C45 25 40 30 35 30C30 30 25 25 25 20Z" fill="#33A2D6"/>
+                                <path d="M35 30C35 35 40 40 45 40C50 40 55 35 55 30" stroke="#33A2D6" stroke-width="2" stroke-linecap="round"/>
+                                <circle cx="35" cy="35" r="3" fill="#FFFFFF"/>
+                            </svg>
+                        </div>
+                        <div class="detail-text">
+                            <h3>Humidity</h3>
+                            <p>65%</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

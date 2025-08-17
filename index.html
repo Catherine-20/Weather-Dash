@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Background Image Container -->
+        <div class="background-image"></div>
+        
+        <!-- Main Content -->
+        <div class="content">
+            <!-- Title -->
+            <h1 class="title">Weather Dashboard</h1>
+            
+            <!-- Search Section -->
+            <div class="search-section">
+                <!-- Search Input -->
+                <div class="search-input-container">
+                    <input 
+                        type="text" 
+                        class="search-input" 
+                        placeholder="city name: eg; Nairobi"
+                    >
+                </div>
+                
+                <!-- Search Button -->
+                <a href="results.html" class="search-button">
+                    <div class="button-content">
+                        <svg class="star-icon" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M8 1.33333L10.06 5.50667L14.6667 6.18L11.3333 9.42L12.12 14L8 11.5067L3.88 14L4.66667 9.42L1.33333 6.18L5.94 5.50667L8 1.33333Z" stroke="#F5F5F5" stroke-width="1.6" fill="none"/>
+                        </svg>
+                        <span class="button-text">Search</span>
+                        <svg class="x-icon" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M4 4L12 12M12 4L4 12" stroke="#F5F5F5" stroke-width="1.6" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
